@@ -1,8 +1,8 @@
-### 👋 Hi, I'm Jiramet Berkban!
+###  Hi, I'm Jiramet Berkban!
 
 Software Engineering Student | Web & Mobile Developer | Passionate about Python & Full-Stack Development
 
-> Building web applications, mobile apps, and data systems 🚀
+> Building web applications, mobile apps, and data systems 
 
 ---
 
@@ -14,13 +14,13 @@ Software Engineering Student | Web & Mobile Developer | Passionate about Python 
 
 ---
 
-### 🚀 Featured Project
+###  Featured Project
 
 * **Std02020268IPFinal2026** — HR Manager & Salary Analytics System (Express, React Native / Expo, MySQL with dual Thai/English support)
 
 ---
 
-### 📫 Connect with me
+###  Connect with me
 
 * Email: `jiramet.be@ku.th`
 * GitHub: [github.com/Jiramet2005](https://github.com/Jiramet2005)
