@@ -1,43 +1,92 @@
+```html
 <div align="center">
 
-# JIRAMET BERKBAN
-### `Jiramet2005` — Software Engineering Student | Web & Mobile Application Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:172554,100:06b6d4&height=220&section=header&text=JIRAMET%20BERKBAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=58&descSize=14" width="100%"/>
 
-> **Developer Profile:** Building structured web applications, cross-platform mobile apps, and AI-enabled data systems with a focus on clean architecture and practical usability.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality.;Turning+Coffee+Into+Code.;Learning+%7C+Building+%7C+Improving.;Code.+Create.+Innovate." />
 
-| Profile Field | Details |
-| :--- | :--- |
-| **Full Name** | Jiramet Berkban |
-| **GitHub Handle** | [@Jiramet2005](https://github.com/Jiramet2005) |
-| **Core Focus** | Full-Stack Web, Mobile Applications, Applied AI & Data Systems |
-| **Contact** | `jiramet.be@ku.th` |
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Jiramet2005-111827?style=for-the-badge&logo=github)](https://github.com/Jiramet2005)
+[![Profile Views](https://komarev.com/ghpvc/?username=Jiramet2005&style=for-the-badge&color=06b6d4&label=PROFILE+VIEWS)](https://github.com/Jiramet2005)
 
 </div>
 
 ---
 
-### Technical Stack
+## `> whoami`
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Programming Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C%23](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
-| **Frontend & Mobile** | ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) |
-| **Backend, Database & Tooling** | ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-404D59?style=flat-square&logo=express&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
+```yaml
+name: Jiramet Berkban
+username: Jiramet2005
+role: Software Development Student
+focus:
+  - Software Development
+  - Database Design
+  - Application Development
+  - Problem Solving
+mindset: "Build. Break. Learn. Improve."
+```
+
+> I believe great software starts with curiosity, grows through experimentation, and becomes powerful through continuous improvement.
+
+## `> tech_stack`
+
+<div align="center">
+
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,cs,js,ts,html,css" />
+
+**FRAMEWORKS & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=react,vue,nodejs,express" />
+
+**DATABASE & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,visualstudio" />
+
+</div>
+
+## `> featured_projects`
+
+| Project | Description |
+|:---|:---|
+| 📊 Stock Management | Inventory & Database Management |
+| 👨‍💻 HR Management | Human Resource Management System |
+| 🤖 AgriMatch AI | AI & Agricultural Technology |
+
+*Explore my repositories for more projects and experiments.*
+
+## `> github_statistics`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jiramet2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4&icon_color=06B6D4" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jiramet2005&theme=tokyonight&hide_border=true&background=0D1117&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4" />
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jiramet2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4" />
+
+</div>
+
+## `> contribution_activity`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jiramet2005&bg_color=0D1117&color=06B6D4&line=06B6D4&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
 
 ---
 
-### Selected Projects
+<div align="center">
 
-| Project | Overview | Key Stack |
-| :--- | :--- | :--- |
-| **AgriMatch AI** *(Team Contributor)* | AI-powered agricultural marketplace focused on rice trading and quality grading workflows across web, backend, and AI services. | Python, TypeScript |
-| **[Std02020268IPFinal2026](https://github.com/Jiramet2005/Std02020268IPFinal2026)** | HR management and salary analytics application with bilingual Thai/English support. | TypeScript, Express, React Native / Expo, MySQL |
-| **[Jiramet-python-code](https://github.com/Jiramet2005/Jiramet-python-code)** | Collection of Python implementations, exercises, and problem-solving scripts. | Python |
-| **[workshop_web_app](https://github.com/Jiramet2005/workshop_web_app)** | Web application developed for coursework and workshop exercises. | C# |
+### `// THINK. CODE. CREATE.`
 
----
+**"Great developers never stop learning."**
 
-### Contact
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:172554,100:09090f&height=120&section=footer" width="100%"/>
 
-* **Email:** `jiramet.be@ku.th`
-* **GitHub:** [github.com/Jiramet2005](https://github.com/Jiramet2005)
+</div>
+```
